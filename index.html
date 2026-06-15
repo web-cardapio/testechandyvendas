@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chandy AR Service | Especialistas em Ar Condicionado Automotivo</title>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="floating-whatsapp">
+    <a href="https://wa.me/5581988581802" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+        <span>Fale conosco</span>
+    </a>
+</div>
+
+<header class="header">
+    <div class="container">
+        <div class="header-inner">
+            <div class="logo">
+                <div class="logo-icon">
+                    <img src="image.png" alt="Chandy AR Service" onerror="this.src='https://via.placeholder.com/50x50?text=C'">
+                </div>
+                <div class="logo-text">
+                    <span class="logo-name">Chandy AR Service</span>
+                    <span class="logo-tag">Ar Condicionado Automotivo</span>
+                </div>
+            </div>
+            <nav class="nav">
+                <a href="#inicio">Início</a>
+                <a href="#servicos">Serviços</a>
+                <a href="#depoimentos">Depoimentos</a>
+                <a href="#agendamento">Agendar</a>
+                <a href="#localizacao">Localização</a>
+            </nav>
+            <div class="header-actions">
+                <a href="tel:5581988581802" class="phone-btn">
+                    <i class="fas fa-phone-alt"></i>
+                    <span>(81) 98858-1802</span>
+                </a>
+                <div class="menu-mobile-btn" id="menuBtn">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
+
+<main>
+    <section class="hero" id="inicio">
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-info">
+                    <div class="hero-badge">
+                        <span>❄️ Mais de 10 anos de excelência</span>
+                    </div>
+                    <h1>Sua climatização automotiva<br>em <span class="gradient-text">mãos especializadas</span></h1>
+                    <p>Atendimento ágil, diagnóstico preciso e serviços com garantia. Cuidamos do seu ar condicionado para você dirigir com conforto em qualquer estação.</p>
+                    <div class="hero-actions">
+                        <a href="#agendamento" class="btn btn-primary">
+                            <i class="fas fa-calendar-check"></i> Agendar serviço
+                        </a>
+                        <a href="https://wa.me/5581988581802" class="btn btn-outline" target="_blank">
+                            <i class="fab fa-whatsapp"></i> WhatsApp
+                        </a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <span class="stat-value">10+</span>
+                            <span class="stat-label">anos de mercado</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-value">4,4</span>
+                            <span class="stat-label">★ de avaliação</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-value">500+</span>
+                            <span class="stat-label">clientes atendidos</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-card">
+                    <div class="info-card">
+                        <div class="info-card-header">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Onde estamos</span>
+                        </div>
+                        <p>Av. Ten. Cleto Campêlo, s/n<br>Moreno - PE, 54811-603</p>
+                        <div class="divider"></div>
+                        <div class="info-card-header">
+                            <i class="fas fa-clock"></i>
+                            <span>Horário de funcionamento</span>
+                        </div>
+                        <p>Segunda a Sexta: <strong>08h - 17h</strong></p>
+                        <div class="status-indicator" id="statusIndicator">
+                            <span class="status-dot"></span>
+                            <span class="status-text" id="statusText">Verificando...</span>
+                        </div>
+                        <a href="https://maps.google.com/?q=Av.+Ten.+Cleto+Campêlo,+s/n+-+Moreno+-+PE" target="_blank" class="map-link">
+                            <i class="fas fa-directions"></i> Como chegar
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="features">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature">
+                    <div class="feature-icon"><i class="fas fa-tachometer-alt"></i></div>
+                    <h3>Atendimento ágil</h3>
+                    <p>Diagnóstico rápido e solução eficiente para seu problema</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon"><i class="fas fa-shield-alt"></i></div>
+                    <h3>Garantia total</h3>
+                    <p>Todos os serviços realizados com garantia de qualidade</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon"><i class="fas fa-hand-holding-usd"></i></div>
+                    <h3>Preço justo</h3>
+                    <p>Orçamento transparente sem surpresas no final</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon"><i class="fas fa-user-tie"></i></div>
+                    <h3>Técnicos experts</h3>
+                    <p>Profissionais capacitados e com vasta experiência</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="services" id="servicos">
+        <div class="container">
+            <div class="section-title">
+                <span class="section-badge">Nossos serviços</span>
+                <h2>Soluções completas para o seu <span class="highlight">ar condicionado</span></h2>
+                <p>Atendemos todas as necessidades do seu sistema de climatização automotiva com qualidade e eficiência</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-item">
+                    <div class="service-icon"><i class="fas fa-search"></i></div>
+                    <h3>Diagnóstico preciso</h3>
+                    <p>Identificamos exatamente a causa do problema</p>
+                    <div class="service-hover">Saiba mais →</div>
+                </div>
+                <div class="service-item">
+                    <div class="service-icon"><i class="fas fa-tools"></i></div>
+                    <h3>Manutenção preventiva</h3>
+                    <p>Evite problemas futuros com revisões periódicas</p>
+                    <div class="service-hover">Saiba mais →</div>
+                </div>
+                <div class="service-item">
+                    <div class="service-icon"><i class="fas fa-exchange-alt"></i></div>
+                    <h3>Reparo de componentes</h3>
+                    <p>Conserto de compressor, válvulas e sistema elétrico</p>
+                    <div class="service-hover">Saiba mais →</div>
+                </div>
+                <div class="service-item">
+                    <div class="service-icon"><i class="fas fa-wind"></i></div>
+                    <h3>Carga de gás refrigerante</h3>
+                    <p>Recarga completa para máximo desempenho</p>
+                    <div class="service-hover">Saiba mais →</div>
+                </div>
+                <div class="service-item">
+                    <div class="service-icon"><i class="fas fa-hand-sparkles"></i></div>
+                    <h3>Higienização completa</h3>
+                    <p>Elimina fungos, bactérias e maus odores</p>
+                    <div class="service-hover">Saiba mais →</div>
+                </div>
+                <div class="service-item">
+                    <div class="service-icon"><i class="fas fa-plug"></i></div>
+                    <h3>Instalação profissional</h3>
+                    <p>Instalação com garantia e qualidade assegurada</p>
+                    <div class="service-hover">Saiba mais →</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonials" id="depoimentos">
+        <div class="container">
+            <div class="section-title">
+                <span class="section-badge">Depoimentos</span>
+                <h2>O que falam sobre <span class="highlight">nosso trabalho</span></h2>
+                <div class="rating-summary">
+                    <div class="rating-number">4,4</div>
+                    <div class="rating-stars">★★★★½</div>
+                    <div class="rating-count">baseado em 69 avaliações</div>
+                </div>
+            </div>
+            <div class="testimonials-slider">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <i class="fas fa-quote-left quote"></i>
+                        <p>"Excelente profissional, resolveu meu problema rapidamente e com preço justo. Recomendo a todos!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">RD</div>
+                        <div class="author-info">
+                            <strong>Robson Domingos</strong>
+                            <span>Cliente há 2 anos</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <i class="fas fa-quote-left quote"></i>
+                        <p>"Atendimento show, nota 10! Meu ar nunca gelou tanto. Serviço de primeira qualidade."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">MP</div>
+                        <div class="author-info">
+                            <strong>Maria Pinheiro</strong>
+                            <span>Recomenda 100%</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <i class="fas fa-quote-left quote"></i>
+                        <p>"Ótimo local, profissionais capacitados e honestos. Resolveram meu problema sem enrolação."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">CM</div>
+                        <div class="author-info">
+                            <strong>Carlos Menezes</strong>
+                            <span>Cliente fiel</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="booking" id="agendamento">
+        <div class="container">
+            <div class="booking-wrapper">
+                <div class="booking-info">
+                    <span class="section-badge">Agende agora</span>
+                    <h2>Pronto para resolver o problema do seu ar?</h2>
+                    <p>Preencha o formulário ao lado e entraremos em contato rapidamente para confirmar seu horário.</p>
+                    <ul class="benefits-list">
+                        <li><i class="fas fa-check-circle"></i> Orçamento sem compromisso</li>
+                        <li><i class="fas fa-check-circle"></i> Garantia em todos os serviços</li>
+                        <li><i class="fas fa-check-circle"></i> Atendimento rápido e eficiente</li>
+                        <li><i class="fas fa-check-circle"></i> Técnicos especializados</li>
+                    </ul>
+                    <div class="contact-highlight">
+                        <i class="fab fa-whatsapp"></i>
+                        <div>
+                            <strong>Atendimento imediato</strong>
+                            <span>Clique e fale direto pelo WhatsApp</span>
+                        </div>
+                        <a href="https://wa.me/5581988581802" target="_blank">Chamar agora →</a>
+                    </div>
+                </div>
+                <div class="booking-form">
+                    <form id="scheduleForm">
+                        <div class="input-group">
+                            <i class="fas fa-user"></i>
+                            <input type="text" id="nome" placeholder="Seu nome completo" required>
+                        </div>
+                        <div class="input-group">
+                            <i class="fas fa-phone"></i>
+                            <input type="tel" id="telefone" placeholder="(81) 99999-9999" required>
+                        </div>
+                        <div class="input-group">
+                            <i class="fas fa-car"></i>
+                            <select id="servico">
+                                <option value="">Qual serviço você precisa?</option>
+                                <option value="diagnostico">Diagnóstico</option>
+                                <option value="manutencao">Manutenção preventiva</option>
+                                <option value="reparo">Reparo / Conserto</option>
+                                <option value="carga">Carga de gás</option>
+                                <option value="higienizacao">Higienização</option>
+                                <option value="instalacao">Instalação</option>
+                            </select>
+                        </div>
+                        <div class="row-2">
+                            <div class="input-group">
+                                <i class="fas fa-calendar"></i>
+                                <input type="date" id="data" placeholder="Data preferida">
+                            </div>
+                            <div class="input-group">
+                                <i class="fas fa-clock"></i>
+                                <select id="horario">
+                                    <option value="">Horário</option>
+                                    <option>08:00 - 09:00</option>
+                                    <option>09:00 - 10:00</option>
+                                    <option>10:00 - 11:00</option>
+                                    <option>11:00 - 12:00</option>
+                                    <option>13:00 - 14:00</option>
+                                    <option>14:00 - 15:00</option>
+                                    <option>15:00 - 16:00</option>
+                                    <option>16:00 - 17:00</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="input-group">
+                            <i class="fas fa-comment"></i>
+                            <textarea id="obs" rows="3" placeholder="Modelo do veículo, observações..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-full">
+                            <i class="fab fa-whatsapp"></i> Enviar agendamento
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="location" id="localizacao">
+        <div class="container">
+            <div class="location-grid">
+                <div class="location-map">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3949.0!2d-35.092!3d-8.108!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x7ab0e8a6e5b7a0f%3A0x5e8c6b9a2f9e0b1!2sMoreno%2C%20PE!5e0!3m2!1spt-BR!2sbr!4v1700000000000!5m2!1spt-BR!2sbr" 
+                        width="100%" 
+                        height="320" 
+                        style="border:0; border-radius: 28px;" 
+                        allowfullscreen="" 
+                        loading="lazy">
+                    </iframe>
+                </div>
+                <div class="location-info">
+                    <div class="location-card">
+                        <i class="fas fa-map-pin"></i>
+                        <h3>Visite nossa oficina</h3>
+                        <p>Av. Ten. Cleto Campêlo, s/n - Miguel Arraes<br>Moreno - PE, 54811-603</p>
+                        <div class="hours">
+                            <p><i class="fas fa-clock"></i> Segunda a Sexta: <strong>08:00 - 17:00</strong></p>
+                        </div>
+                        <div class="contact-buttons">
+                            <a href="https://maps.google.com/?q=Av.+Ten.+Cleto+Campêlo,+s/n+-+Moreno+-+PE" target="_blank" class="btn-maps">
+                                <i class="fas fa-directions"></i> Traçar rota
+                            </a>
+                            <a href="tel:5581988581802" class="btn-call">
+                                <i class="fas fa-phone-alt"></i> Ligar
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <div class="container">
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <img src="image.png" alt="Chandy" onerror="this.src='https://via.placeholder.com/50x50?text=C'">
+                <div>
+                    <h4>Chandy AR Service</h4>
+                    <p>Ar Condicionado Automotivo</p>
+                </div>
+            </div>
+            <div class="footer-links">
+                <a href="#inicio">Início</a>
+                <a href="#servicos">Serviços</a>
+                <a href="#depoimentos">Depoimentos</a>
+                <a href="#agendamento">Agendamento</a>
+            </div>
+            <div class="footer-social">
+                <a href="https://wa.me/5581988581802" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+            </div>
+        </div>
+        <div class="footer-copyright">
+            <p>© 2024 Chandy AR Service - Há mais de 10 anos resolvendo seu problema com excelência</p>
+        </div>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
